@@ -1,0 +1,1050 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - list [ref=e4]:
+      - listitem [ref=e5]:
+        - text: 
+        - link "京东首页" [ref=e6] [cursor=pointer]:
+          - /url: //www.jd.com/
+      - listitem [ref=e7]:
+        - generic [ref=e8]:  北京
+    - list [ref=e9]:
+      - listitem [ref=e10]:
+        - link "你好，请登录" [ref=e11] [cursor=pointer]:
+          - /url: javascript:login();
+        - link "免费注册" [ref=e12] [cursor=pointer]:
+          - /url: javascript:regist();
+      - listitem [ref=e13]
+      - listitem [ref=e14]:
+        - link "我的订单" [ref=e16] [cursor=pointer]:
+          - /url: //order.jd.com/center/list.action
+      - listitem [ref=e17]
+      - listitem [ref=e18]:
+        - generic [ref=e19]:
+          - link "我的京东" [ref=e20] [cursor=pointer]:
+            - /url: //home.jd.com/
+          - generic [ref=e21]: 
+      - listitem [ref=e22]
+      - listitem [ref=e23]:
+        - generic [ref=e24]:
+          - link "企业采购" [ref=e25] [cursor=pointer]:
+            - /url: //b.jd.com/
+          - generic [ref=e26]: 
+      - listitem [ref=e27]
+      - listitem [ref=e28]:
+        - generic [ref=e29]:
+          - text: 客户服务
+          - generic [ref=e30]: 
+      - listitem [ref=e31]
+      - listitem [ref=e32]:
+        - generic [ref=e33]:
+          - text: 网站导航
+          - generic [ref=e34]: 
+      - listitem [ref=e35]
+      - listitem [ref=e36]:
+        - link "手机京东" [ref=e38] [cursor=pointer]:
+          - /url: //app.jd.com/
+      - listitem [ref=e39]
+      - listitem [ref=e40]:
+        - link "网站无障碍" [ref=e42] [cursor=pointer]:
+          - /url: javascript:void(0)
+  - generic [ref=e44]:
+    - generic [ref=e46]:
+      - generic [ref=e49]:
+        - generic [ref=e50]:
+          - img "logo" [ref=e51]
+          - link [ref=e52] [cursor=pointer]:
+            - /url: javascript:void(0);
+          - link [ref=e53] [cursor=pointer]:
+            - /url: javascript:void(0);
+        - generic [ref=e54]:
+          - generic [ref=e56]:
+            - textbox [ref=e58]: 电脑
+            - link "搜索" [active] [ref=e59] [cursor=pointer]:
+              - /url: javascript:void(0);
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - link "中性笔" [ref=e62] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e63]:
+              - link "半身裙" [ref=e64] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e65]:
+              - link "冰柜家用" [ref=e66] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e67]:
+              - link "咖啡杯" [ref=e68] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e69]:
+              - link "空调清洗剂" [ref=e70] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e71]:
+              - link "烹饪锅具" [ref=e72] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e73]:
+              - link "暗影精灵6" [ref=e74] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e75]:
+              - link "沙发套" [ref=e76] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e77]:
+              - link "吸管杯" [ref=e78] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e79]:
+              - link "洁厕灵" [ref=e80] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e81]:
+              - link "led灯泡" [ref=e82] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e83]:
+              - link "足浴盆" [ref=e84] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e85]:
+              - link "乌苏啤酒" [ref=e86] [cursor=pointer]:
+                - /url: javascript:void(0);
+            - listitem [ref=e87]:
+              - link "茉莉花茶" [ref=e88] [cursor=pointer]:
+                - /url: javascript:void(0);
+      - main [ref=e93]:
+        - generic [ref=e95]:
+          - generic [ref=e96]: 分类
+          - menubar [ref=e97]:
+            - menuitem "冰洗 / 空调 / 电视 / 厨卫大电" [ref=e98]:
+              - generic [ref=e99]:
+                - link "冰洗 /" [ref=e101] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "空调 /" [ref=e102] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "电视 /" [ref=e103] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "厨卫大电" [ref=e104] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "电脑 / 办公 / 文具用品" [ref=e105]:
+              - generic [ref=e106]:
+                - link "电脑 /" [ref=e108] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "办公 /" [ref=e109] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "文具用品" [ref=e110] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "手机 / 运营商 / 数码" [ref=e111]:
+              - generic [ref=e112]:
+                - link "手机 /" [ref=e114] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "运营商 /" [ref=e115] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "数码" [ref=e116] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "生活电器 / 厨房小电 / 个护健康" [ref=e117]:
+              - generic [ref=e118]:
+                - link "生活电器 /" [ref=e120] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "厨房小电 /" [ref=e121] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "个护健康" [ref=e122] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "食品 / 酒类 / 生鲜 / 特产" [ref=e123]:
+              - generic [ref=e124]:
+                - link "食品 /" [ref=e126] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "酒类 /" [ref=e127] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "生鲜 /" [ref=e128] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "特产" [ref=e129] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "美妆 / 个护清洁 / 宠物" [ref=e130]:
+              - generic [ref=e131]:
+                - link "美妆 /" [ref=e133] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "个护清洁 /" [ref=e134] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "宠物" [ref=e135] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "元器件 / 劳保物资 / 五金机电" [ref=e136]:
+              - generic [ref=e137]:
+                - link "元器件 /" [ref=e139] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "劳保物资 /" [ref=e140] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "五金机电" [ref=e141] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "家装 / 建材 / 家具" [ref=e142]:
+              - generic [ref=e143]:
+                - link "家装 /" [ref=e145] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "建材 /" [ref=e146] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "家具" [ref=e147] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "家居日用 / 厨具" [ref=e148]:
+              - generic [ref=e149]:
+                - link "家居日用 /" [ref=e151] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "厨具" [ref=e152] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "男鞋 / 运动 / 户外" [ref=e153]:
+              - generic [ref=e154]:
+                - link "男鞋 /" [ref=e156] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "运动 /" [ref=e157] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "户外" [ref=e158] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "男装 / 女装 / 童装 / 内衣" [ref=e159]:
+              - generic [ref=e160]:
+                - link "男装 /" [ref=e162] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "女装 /" [ref=e163] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "童装 /" [ref=e164] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "内衣" [ref=e165] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "京东买药 / 计生情趣" [ref=e166]:
+              - generic [ref=e167]:
+                - link "京东买药 /" [ref=e169] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "计生情趣" [ref=e170] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "房产 / 汽车 / 汽车用品" [ref=e171]:
+              - generic [ref=e172]:
+                - link "房产 /" [ref=e174] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "汽车 /" [ref=e175] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "汽车用品" [ref=e176] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "图书 / 文娱 / 教育 / 电子书" [ref=e177]:
+              - generic [ref=e178]:
+                - link "图书 /" [ref=e180] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "文娱 /" [ref=e181] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "教育 /" [ref=e182] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "电子书" [ref=e183] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "女鞋 / 箱包 / 钟表 / 珠宝" [ref=e184]:
+              - generic [ref=e185]:
+                - link "女鞋 /" [ref=e187] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "箱包 /" [ref=e188] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "钟表 /" [ref=e189] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "珠宝" [ref=e190] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "母婴 / 玩具乐器" [ref=e191]:
+              - generic [ref=e192]:
+                - link "母婴 /" [ref=e194] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "玩具乐器" [ref=e195] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "机票 / 酒店 / 旅游 / 生活" [ref=e196]:
+              - generic [ref=e197]:
+                - link "机票 /" [ref=e199] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "酒店 /" [ref=e200] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "旅游 /" [ref=e201] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "生活" [ref=e202] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "艺术 / 礼品鲜花 / 农牧园艺" [ref=e203]:
+              - generic [ref=e204]:
+                - link "艺术 /" [ref=e206] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "礼品鲜花 /" [ref=e207] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "农牧园艺" [ref=e208] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "安装 / 维修 / 清洗 / 二手" [ref=e209]:
+              - generic [ref=e210]:
+                - link "安装 /" [ref=e212] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "维修 /" [ref=e213] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "清洗 /" [ref=e214] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "二手" [ref=e215] [cursor=pointer]:
+                  - /url: javascript:void(0);
+            - menuitem "支付 / 白条 / 保险 / 企业金融" [ref=e216]:
+              - generic [ref=e217]:
+                - link "支付 /" [ref=e219] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "白条 /" [ref=e220] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "保险 /" [ref=e221] [cursor=pointer]:
+                  - /url: javascript:void(0);
+                - link "企业金融" [ref=e222] [cursor=pointer]:
+                  - /url: javascript:void(0);
+        - generic [ref=e225]:
+          - generic [ref=e227]:
+            - link [ref=e231] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e232]:
+                - generic [ref=e233]: 定制家装美学
+                - generic [ref=e234]: 点亮生活每一处细节
+                - generic [ref=e235]: 品质保障 限时优惠
+            - link [ref=e1339] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e240]:
+                - generic [ref=e241]: 电脑全系性能巅峰
+                - generic [ref=e242]: 工作娱乐畅享无忧
+                - generic [ref=e243]: 极速性能 超值钜惠
+            - link [ref=e1341] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e248]:
+                - generic [ref=e249]: 智能家电臻品之选
+                - generic [ref=e250]: 畅享家居全新境界
+                - generic [ref=e251]: 高效节能 惊喜优惠
+            - link [ref=e1343] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e256]:
+                - generic [ref=e257]: 高效办公解决方案
+                - generic [ref=e258]: 安全打印一目了然
+                - generic [ref=e259]: 全天守护 专属折扣
+            - link "创新手机科技 折叠时尚触手可及 流畅体验 限时钜惠" [ref=e1344] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e264]:
+                - generic [ref=e265]: 创新手机科技
+                - generic [ref=e266]: 折叠时尚触手可及
+                - generic [ref=e267]: 流畅体验 限时钜惠
+            - link [ref=e271] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e272]:
+                - generic [ref=e273]: 秋冬风尚穿搭
+                - generic [ref=e274]: 演绎个性潮流新主张
+                - generic [ref=e275]: 百搭设计 爆款直降
+            - link [ref=e279] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e280]:
+                - generic [ref=e281]: 定制家装美学
+                - generic [ref=e282]: 点亮生活每一处细节
+                - generic [ref=e283]: 品质保障 限时优惠
+            - link [ref=e287] [cursor=pointer]:
+              - /url: javascript:void(0);
+              - generic [ref=e288]:
+                - generic [ref=e289]: 电脑全系性能巅峰
+                - generic [ref=e290]: 工作娱乐畅享无忧
+                - generic [ref=e291]: 极速性能 超值钜惠
+          - list [ref=e292]:
+            - listitem [ref=e293]:
+              - button "1" [ref=e294] [cursor=pointer]
+            - listitem [ref=e295]:
+              - button "2" [ref=e296] [cursor=pointer]
+            - listitem [ref=e297]:
+              - button "3" [ref=e298] [cursor=pointer]
+            - listitem [ref=e299]:
+              - button "4" [ref=e300] [cursor=pointer]
+            - listitem [ref=e301]:
+              - button "5" [ref=e302] [cursor=pointer]
+            - listitem [ref=e303]:
+              - button "6" [ref=e304] [cursor=pointer]
+        - complementary [ref=e305]:
+          - generic [ref=e306]:
+            - link [ref=e307] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link [ref=e308] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link [ref=e309] [cursor=pointer]:
+              - /url: javascript:void(0);
+            - link [ref=e310] [cursor=pointer]:
+              - /url: javascript:void(0);
+    - generic [ref=e315]:
+      - generic [ref=e317] [cursor=pointer]:
+        - img [ref=e318]
+        - generic [ref=e320]: 为你推荐
+      - generic [ref=e323]:
+        - link "卡萨帝（Casarte）燃气热水器16升家用天然气增压水伺服母婴级恒温一级静音以旧换新可嵌入式免费上门安装 16L 【恒温升级】小体积CP3 外观漂亮 温度稳定 美观大方 加热效果好 易于操控 保护得当 使用舒适 安装快速 与实力并存 工艺精美 多档控温 闭眼入都靠谱 ¥ 3998. 00" [ref=e326] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e329]
+          - generic [ref=e335]: 卡萨帝（Casarte）燃气热水器16升家用天然气增压水伺服母婴级恒温一级静音以旧换新可嵌入式免费上门安装 16L 【恒温升级】小体积CP3
+          - generic [ref=e337]:
+            - generic [ref=e338]:
+              - generic [ref=e339]: 外观漂亮
+              - generic [ref=e340]: 温度稳定
+              - generic [ref=e341]: 美观大方
+              - generic [ref=e342]: 加热效果好
+              - generic [ref=e343]: 易于操控
+              - generic [ref=e344]: 保护得当
+              - generic [ref=e345]: 使用舒适
+              - generic [ref=e346]: 安装快速
+              - generic [ref=e347]: 与实力并存
+              - generic [ref=e348]: 工艺精美
+              - generic [ref=e349]: 多档控温
+            - generic [ref=e350]: 闭眼入都靠谱
+          - generic [ref=e354]:
+            - generic [ref=e355]: ¥
+            - generic [ref=e356]: "3998."
+            - generic [ref=e357]: "00"
+        - link "Anciently男鞋2026新款轻便透气百搭休闲鞋男轻质软底男士平底开车鞋子男 黑桔 41 修脚显瘦 做工精细 潮流时尚 实惠好物放心选 ¥ 699. 00" [ref=e361] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e364]
+          - generic [ref=e370]: Anciently男鞋2026新款轻便透气百搭休闲鞋男轻质软底男士平底开车鞋子男 黑桔 41
+          - generic [ref=e372]:
+            - generic [ref=e373]:
+              - generic [ref=e374]: 修脚显瘦
+              - generic [ref=e375]: 做工精细
+              - generic [ref=e376]: 潮流时尚
+            - generic [ref=e377]: 实惠好物放心选
+          - generic [ref=e381]:
+            - generic [ref=e382]: ¥
+            - generic [ref=e383]: "699."
+            - generic [ref=e384]: "00"
+        - link "西赛尼定制浴室柜陶瓷一体盆非标定做订制卫生间洗脸洗手洗漱台盆柜组合 圆角美妆100/101/102/103/104/105/106/107/108/109cm 免费定制台盆长度，请务必告知客服所需尺寸，送安装 30日售出超100件 商品好评率97% 品质保障安心购 ¥ 2169. 00" [ref=e388] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e391]
+          - generic [ref=e397]: 西赛尼定制浴室柜陶瓷一体盆非标定做订制卫生间洗脸洗手洗漱台盆柜组合 圆角美妆100/101/102/103/104/105/106/107/108/109cm 免费定制台盆长度，请务必告知客服所需尺寸，送安装
+          - generic [ref=e399]:
+            - generic [ref=e400]: 30日售出超100件
+            - generic [ref=e401]: 商品好评率97%
+            - generic [ref=e402]: 品质保障安心购
+          - generic [ref=e406]:
+            - generic [ref=e407]: ¥
+            - generic [ref=e408]: "2169."
+            - generic [ref=e409]: "00"
+        - link "黄帝内经素问灵枢经大字梅花本素问原版正版皇帝经典自学中医四大名著入门小方医学类书籍养生基础理论搭本草纲目伤寒论神农本草经 品质一流 图文清晰 印刷上乘 珍藏佳品 保存完好 品质保障安心购 ¥ 82. 75" [ref=e413] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e416]
+          - generic [ref=e422]: 黄帝内经素问灵枢经大字梅花本素问原版正版皇帝经典自学中医四大名著入门小方医学类书籍养生基础理论搭本草纲目伤寒论神农本草经
+          - generic [ref=e424]:
+            - generic [ref=e425]:
+              - generic [ref=e426]: 品质一流
+              - generic [ref=e427]: 图文清晰
+              - generic [ref=e428]: 印刷上乘
+              - generic [ref=e429]: 珍藏佳品
+              - generic [ref=e430]: 保存完好
+            - generic [ref=e431]: 品质保障安心购
+          - generic [ref=e435]:
+            - generic [ref=e436]: ¥
+            - generic [ref=e437]: "82."
+            - generic [ref=e438]: "75"
+        - link "惠达（HUIDA）智能马桶无水压限制脚踢翻盖泡沫盾轻音冲水坐便器ES66免费送装 京东超市 京东物流 实惠好物放心选 ¥ 1998. 00" [ref=e442] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e445]
+          - generic [ref=e453]: 惠达（HUIDA）智能马桶无水压限制脚踢翻盖泡沫盾轻音冲水坐便器ES66免费送装
+          - generic [ref=e455]:
+            - generic [ref=e456]: 京东超市
+            - generic [ref=e457]: 京东物流
+            - generic [ref=e458]: 实惠好物放心选
+          - generic [ref=e462]:
+            - generic [ref=e463]: ¥
+            - generic [ref=e464]: "1998."
+            - generic [ref=e465]: "00"
+        - link "东鹏（DONGPENG）马桶家用虹吸式普通马桶大冲力静音防臭抗菌大口径抽水陶瓷坐便器 【360°涡旋暴风虹吸】W6551 250/300/350/400MM坑距下单备注 商品好评率99% 买过的都赞不绝口 ¥ 1458. 00" [ref=e469] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e472]
+          - generic [ref=e478]: 东鹏（DONGPENG）马桶家用虹吸式普通马桶大冲力静音防臭抗菌大口径抽水陶瓷坐便器 【360°涡旋暴风虹吸】W6551 250/300/350/400MM坑距下单备注
+          - generic [ref=e480]:
+            - generic [ref=e481]: 商品好评率99%
+            - generic [ref=e482]: 买过的都赞不绝口
+          - generic [ref=e486]:
+            - generic [ref=e487]: ¥
+            - generic [ref=e488]: "1458."
+            - generic [ref=e489]: "00"
+        - link "卡仕达（CASKA）适用大众朗逸速腾原车屏升级360全景系统防撞预警carplay M600-ADAS预警 AI语音声控 原车屏升级+360全景影像系统 分期免息 6期 画质清晰 屏幕清晰 操作便捷 好用易用 操作灵敏 稳定性强 设计合理 材质厚实 安装简便 闭眼入都靠谱 ¥ 3031. 00" [ref=e493] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e496]
+          - generic [ref=e502]: 卡仕达（CASKA）适用大众朗逸速腾原车屏升级360全景系统防撞预警carplay M600-ADAS预警 AI语音声控 原车屏升级+360全景影像系统
+          - generic [ref=e504]:
+            - generic [ref=e505]:
+              - generic [ref=e506]: 分期免息
+              - generic [ref=e507]: 6期
+            - generic [ref=e508]:
+              - generic [ref=e509]: 画质清晰
+              - generic [ref=e510]: 屏幕清晰
+              - generic [ref=e511]: 操作便捷
+              - generic [ref=e512]: 好用易用
+              - generic [ref=e513]: 操作灵敏
+              - generic [ref=e514]: 稳定性强
+              - generic [ref=e515]: 设计合理
+              - generic [ref=e516]: 材质厚实
+              - generic [ref=e517]: 安装简便
+            - generic [ref=e518]: 闭眼入都靠谱
+          - generic [ref=e522]:
+            - generic [ref=e523]: ¥
+            - generic [ref=e524]: "3031."
+            - generic [ref=e525]: "00"
+        - link "DURAVIT（杜拉维特）新品全功能智能马桶自动感应冲水脚感翻圈智能坐便器 622000【闪烁U升级版】-305坑距 闭眼入都靠谱 ¥ 12888. 00" [ref=e529] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e532]
+          - generic [ref=e538]: DURAVIT（杜拉维特）新品全功能智能马桶自动感应冲水脚感翻圈智能坐便器 622000【闪烁U升级版】-305坑距
+          - generic [ref=e541]: 闭眼入都靠谱
+          - generic [ref=e545]:
+            - generic [ref=e546]: ¥
+            - generic [ref=e547]: "12888."
+            - generic [ref=e548]: "00"
+        - link "中国黄金（CHINA GOLD）黄金项链女足金暴富小金砖项链送老婆女友母亲节礼物 足金套链【约3.7g】 分期免息 3期 送给TA 小巧玲珑 都说好看 小巧精致 高端大气 新颖时尚 品质保障安心购 ¥ 5920. 00" [ref=e552] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e555]
+          - generic [ref=e561]: 中国黄金（CHINA GOLD）黄金项链女足金暴富小金砖项链送老婆女友母亲节礼物 足金套链【约3.7g】
+          - generic [ref=e563]:
+            - generic [ref=e564]:
+              - generic [ref=e565]: 分期免息
+              - generic [ref=e566]: 3期
+            - generic [ref=e567]:
+              - generic [ref=e568]: 送给TA
+              - generic [ref=e569]: 小巧玲珑
+              - generic [ref=e570]: 都说好看
+              - generic [ref=e571]: 小巧精致
+              - generic [ref=e572]: 高端大气
+              - generic [ref=e573]: 新颖时尚
+            - generic [ref=e574]: 品质保障安心购
+          - generic [ref=e578]:
+            - generic [ref=e579]: ¥
+            - generic [ref=e580]: "5920."
+            - generic [ref=e581]: "00"
+        - link "富安娜家纺 100支长绒棉床笠单件 床垫保护套床笠罩子纯棉防滑套 单件床笠【60S长绒棉款】绿 180cm*200cm 分期免息 6期 商品好评率100% 品质保障安心购 ¥ 286. 00" [ref=e585] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e588]
+          - generic [ref=e594]: 富安娜家纺 100支长绒棉床笠单件 床垫保护套床笠罩子纯棉防滑套 单件床笠【60S长绒棉款】绿 180cm*200cm
+          - generic [ref=e596]:
+            - generic [ref=e597]:
+              - generic [ref=e598]: 分期免息
+              - generic [ref=e599]: 6期
+            - generic [ref=e600]: 商品好评率100%
+            - generic [ref=e601]: 品质保障安心购
+          - generic [ref=e605]:
+            - generic [ref=e606]: ¥
+            - generic [ref=e607]: "286."
+            - generic [ref=e608]: "00"
+        - link "飞鹤奶粉茁然-茁护 全面营养自护力儿童配方奶粉 4段(3-6岁适用) 750克 4段750g【新老包装随机发】 香味宜人 奶味香浓 毫无破损 品质保障安心购 ¥ 125. 00" [ref=e612] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e615]
+          - generic [ref=e621]: 飞鹤奶粉茁然-茁护 全面营养自护力儿童配方奶粉 4段(3-6岁适用) 750克 4段750g【新老包装随机发】
+          - generic [ref=e623]:
+            - generic [ref=e624]:
+              - generic [ref=e625]: 香味宜人
+              - generic [ref=e626]: 奶味香浓
+              - generic [ref=e627]: 毫无破损
+            - generic [ref=e628]: 品质保障安心购
+          - generic [ref=e632]:
+            - generic [ref=e633]: ¥
+            - generic [ref=e634]: "125."
+            - generic [ref=e635]: "00"
+        - link "金橡树泰舒天然乳胶床垫泰国进口原液榻榻米双人可定制1.8*2米软硬适中 分期免息 6期 毫无异味 感觉舒适 软硬适中 尺寸合适 厚薄适中 做工精细 睡眠质量佳 支撑力强 稳定性佳 结实耐用 高端大气 配件丰富 实惠好物放心选 ¥ 1351. 00" [ref=e639] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e642]
+          - generic [ref=e650]: 金橡树泰舒天然乳胶床垫泰国进口原液榻榻米双人可定制1.8*2米软硬适中
+          - generic [ref=e652]:
+            - generic [ref=e653]:
+              - generic [ref=e654]: 分期免息
+              - generic [ref=e655]: 6期
+            - generic [ref=e656]:
+              - generic [ref=e657]: 毫无异味
+              - generic [ref=e658]: 感觉舒适
+              - generic [ref=e659]: 软硬适中
+              - generic [ref=e660]: 尺寸合适
+              - generic [ref=e661]: 厚薄适中
+              - generic [ref=e662]: 做工精细
+              - generic [ref=e663]: 睡眠质量佳
+              - generic [ref=e664]: 支撑力强
+              - generic [ref=e665]: 稳定性佳
+              - generic [ref=e666]: 结实耐用
+              - generic [ref=e667]: 高端大气
+              - generic [ref=e668]: 配件丰富
+            - generic [ref=e669]: 实惠好物放心选
+          - generic [ref=e673]:
+            - generic [ref=e674]: ¥
+            - generic [ref=e675]: "1351."
+            - generic [ref=e676]: "00"
+        - link "家用梯凳多功能登高梯子可抽拉两用实木加厚梯子置物架稳步爬梯凳 免安装实木梯凳（水平伸缩）胡桃色 京东物流 闭眼入都靠谱 ¥ 1048. 00" [ref=e680] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e683]
+          - generic [ref=e689]: 家用梯凳多功能登高梯子可抽拉两用实木加厚梯子置物架稳步爬梯凳 免安装实木梯凳（水平伸缩）胡桃色
+          - generic [ref=e691]:
+            - generic [ref=e692]: 京东物流
+            - generic [ref=e693]: 闭眼入都靠谱
+          - generic [ref=e697]:
+            - generic [ref=e698]: ¥
+            - generic [ref=e699]: "1048."
+            - generic [ref=e700]: "00"
+        - link "雪夕（XUEXI）妈妈装春装风衣2026新款洋气连帽拉链母亲节礼物休闲上衣 柔软舒适 洗不掉色 尺码合适 买过的都赞不绝口 ¥ 336. 60" [ref=e704] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e707]
+          - generic [ref=e715]: 雪夕（XUEXI）妈妈装春装风衣2026新款洋气连帽拉链母亲节礼物休闲上衣
+          - generic [ref=e717]:
+            - generic [ref=e718]:
+              - generic [ref=e719]: 柔软舒适
+              - generic [ref=e720]: 洗不掉色
+              - generic [ref=e721]: 尺码合适
+            - generic [ref=e722]: 买过的都赞不绝口
+          - generic [ref=e726]:
+            - generic [ref=e727]: ¥
+            - generic [ref=e728]: "336."
+            - generic [ref=e729]: "60"
+        - link "满乡玉宝玉石锗石托玛琳电加热床垫双温双控韩国火炕榻榻米玉石加热垫子 01 锗玉混款 190cm*120cm 分期免息 24期 商品好评率99% 买过的都赞不绝口 ¥ 540. 00" [ref=e733] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e736]
+          - generic [ref=e742]: 满乡玉宝玉石锗石托玛琳电加热床垫双温双控韩国火炕榻榻米玉石加热垫子 01 锗玉混款 190cm*120cm
+          - generic [ref=e744]:
+            - generic [ref=e745]:
+              - generic [ref=e746]: 分期免息
+              - generic [ref=e747]: 24期
+            - generic [ref=e748]: 商品好评率99%
+            - generic [ref=e749]: 买过的都赞不绝口
+          - generic [ref=e753]:
+            - generic [ref=e754]: ¥
+            - generic [ref=e755]: "540."
+            - generic [ref=e756]: "00"
+        - link "361°儿童自行车3-6-8岁双碟刹宝宝脚踏车男女小孩辅助轮单车18寸粉色 宝贝漂亮 十分顺滑 工艺精致 尺寸合适 做工精致 顺滑流畅 做工优良 用量很足 骑着合适 材料柔软 坚固耐用 材质触感舒适 省心省力 实惠好物放心选 ¥ 439. 00" [ref=e760] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e763]
+          - generic [ref=e771]: 361°儿童自行车3-6-8岁双碟刹宝宝脚踏车男女小孩辅助轮单车18寸粉色
+          - generic [ref=e773]:
+            - generic [ref=e774]:
+              - generic [ref=e775]: 宝贝漂亮
+              - generic [ref=e776]: 十分顺滑
+              - generic [ref=e777]: 工艺精致
+              - generic [ref=e778]: 尺寸合适
+              - generic [ref=e779]: 做工精致
+              - generic [ref=e780]: 顺滑流畅
+              - generic [ref=e781]: 做工优良
+              - generic [ref=e782]: 用量很足
+              - generic [ref=e783]: 骑着合适
+              - generic [ref=e784]: 材料柔软
+              - generic [ref=e785]: 坚固耐用
+              - generic [ref=e786]: 材质触感舒适
+              - generic [ref=e787]: 省心省力
+            - generic [ref=e788]: 实惠好物放心选
+          - generic [ref=e792]:
+            - generic [ref=e793]: ¥
+            - generic [ref=e794]: "439."
+            - generic [ref=e795]: "00"
+        - link "小牧卫浴轻智能马桶九牧系列座圈加热离座冲水零压劲冲小户型S3e 305坑距 京东物流 分期免息 3期 商品好评率99% 闭眼入都靠谱 ¥ 1158. 00" [ref=e799] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e802]
+          - generic [ref=e810]: 小牧卫浴轻智能马桶九牧系列座圈加热离座冲水零压劲冲小户型S3e 305坑距
+          - generic [ref=e812]:
+            - generic [ref=e813]: 京东物流
+            - generic [ref=e814]:
+              - generic [ref=e815]: 分期免息
+              - generic [ref=e816]: 3期
+            - generic [ref=e817]: 商品好评率99%
+            - generic [ref=e818]: 闭眼入都靠谱
+          - generic [ref=e822]:
+            - generic [ref=e823]: ¥
+            - generic [ref=e824]: "1158."
+            - generic [ref=e825]: "00"
+        - link "嫁接刀原装进口德国进口高级钢嫁接刀嫁接专用刀左右手折叠刀户外 不含膜 耐用十年右手用嫁接刀(单面 买过的都赞不绝口 ¥ 38. 00" [ref=e829] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e832]
+          - generic [ref=e838]: 嫁接刀原装进口德国进口高级钢嫁接刀嫁接专用刀左右手折叠刀户外 不含膜 耐用十年右手用嫁接刀(单面
+          - generic [ref=e841]: 买过的都赞不绝口
+          - generic [ref=e845]:
+            - generic [ref=e846]: ¥
+            - generic [ref=e847]: "38."
+            - generic [ref=e848]: "00"
+        - link "佤歌莉娜新款A类全棉磨毛床护垫防滑软垫折叠垫被大豆纤维床垫遮盖物 宾利兰【A类母婴级】 120*200cm 分期免息 6期 品质保障安心购 ¥ 1488. 00" [ref=e852] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e855]
+          - generic [ref=e861]: 佤歌莉娜新款A类全棉磨毛床护垫防滑软垫折叠垫被大豆纤维床垫遮盖物 宾利兰【A类母婴级】 120*200cm
+          - generic [ref=e863]:
+            - generic [ref=e864]:
+              - generic [ref=e865]: 分期免息
+              - generic [ref=e866]: 6期
+            - generic [ref=e867]: 品质保障安心购
+          - generic [ref=e871]:
+            - generic [ref=e872]: ¥
+            - generic [ref=e873]: "1488."
+            - generic [ref=e874]: "00"
+        - link "万和（Vanward）即热式电热水器变频恒温淋浴家用卫浴加热器速热防漏电洗澡器小型集成洗澡机免储水 8500W 【黑耀灰】水电分离 玻璃面板 分期免息 6期 加热效果好 不占空间 秒出热水 美观大方 非常好用 安装服务好 安装快速 外观漂亮 携带方便 能耗较小 清洁能力强 功率强劲 品质保障安心购 ¥ 975. 00" [ref=e878] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e881]
+          - generic [ref=e887]: 万和（Vanward）即热式电热水器变频恒温淋浴家用卫浴加热器速热防漏电洗澡器小型集成洗澡机免储水 8500W 【黑耀灰】水电分离 玻璃面板
+          - generic [ref=e889]:
+            - generic [ref=e890]:
+              - generic [ref=e891]: 分期免息
+              - generic [ref=e892]: 6期
+            - generic [ref=e893]:
+              - generic [ref=e894]: 加热效果好
+              - generic [ref=e895]: 不占空间
+              - generic [ref=e896]: 秒出热水
+              - generic [ref=e897]: 美观大方
+              - generic [ref=e898]: 非常好用
+              - generic [ref=e899]: 安装服务好
+              - generic [ref=e900]: 安装快速
+              - generic [ref=e901]: 外观漂亮
+              - generic [ref=e902]: 携带方便
+              - generic [ref=e903]: 能耗较小
+              - generic [ref=e904]: 清洁能力强
+              - generic [ref=e905]: 功率强劲
+            - generic [ref=e906]: 品质保障安心购
+          - generic [ref=e910]:
+            - generic [ref=e911]: ¥
+            - generic [ref=e912]: "975."
+            - generic [ref=e913]: "00"
+        - link "闲鸟（XIANNIAO）车载床延长垫露营床护头挡折叠延长板特斯拉SUV汽车后排睡觉神器 车载露营延长床垫-科技灰 通用型 儿童婴儿车用户外自驾游装备 分期免息 3期 设计合理 工艺精致 结实耐用 完美匹配 方便实用 操作简便 简单好用 尺寸合适 大小合适 美观大方 时尚大气 十分方便 整洁大方 柔软舒服 买过的都赞不绝口 ¥ 218. 00" [ref=e917] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e920]
+          - generic [ref=e926]: 闲鸟（XIANNIAO）车载床延长垫露营床护头挡折叠延长板特斯拉SUV汽车后排睡觉神器 车载露营延长床垫-科技灰 通用型 儿童婴儿车用户外自驾游装备
+          - generic [ref=e928]:
+            - generic [ref=e929]:
+              - generic [ref=e930]: 分期免息
+              - generic [ref=e931]: 3期
+            - generic [ref=e932]:
+              - generic [ref=e933]: 设计合理
+              - generic [ref=e934]: 工艺精致
+              - generic [ref=e935]: 结实耐用
+              - generic [ref=e936]: 完美匹配
+              - generic [ref=e937]: 方便实用
+              - generic [ref=e938]: 操作简便
+              - generic [ref=e939]: 简单好用
+              - generic [ref=e940]: 尺寸合适
+              - generic [ref=e941]: 大小合适
+              - generic [ref=e942]: 美观大方
+              - generic [ref=e943]: 时尚大气
+              - generic [ref=e944]: 十分方便
+              - generic [ref=e945]: 整洁大方
+              - generic [ref=e946]: 柔软舒服
+            - generic [ref=e947]: 买过的都赞不绝口
+          - generic [ref=e951]:
+            - generic [ref=e952]: ¥
+            - generic [ref=e953]: "218."
+            - generic [ref=e954]: "00"
+        - link "曲臂道闸杆90度折叠八角杆180度栅栏杆停车场限高升降折叠杆 100*45 180度曲臂6米内【带胶条】 分期免息 12期 品质保障安心购 ¥ 855. 00" [ref=e958] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e961]
+          - generic [ref=e967]: 曲臂道闸杆90度折叠八角杆180度栅栏杆停车场限高升降折叠杆 100*45 180度曲臂6米内【带胶条】
+          - generic [ref=e969]:
+            - generic [ref=e970]:
+              - generic [ref=e971]: 分期免息
+              - generic [ref=e972]: 12期
+            - generic [ref=e973]: 品质保障安心购
+          - generic [ref=e977]:
+            - generic [ref=e978]: ¥
+            - generic [ref=e979]: "855."
+            - generic [ref=e980]: "00"
+        - link "迪士尼（Disney）婴儿衣服礼盒纯棉新生儿春夏秋冬男女宝宝满月百天见面礼物用品 眠梦米妮保暖24件套礼盒装 59cm （建议0-3个月） 用量很足 漂亮大气上档次 高端大气 宝贝漂亮 生活方便 买过的都赞不绝口 ¥ 239. 00" [ref=e984] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e987]
+          - generic [ref=e993]: 迪士尼（Disney）婴儿衣服礼盒纯棉新生儿春夏秋冬男女宝宝满月百天见面礼物用品 眠梦米妮保暖24件套礼盒装 59cm （建议0-3个月）
+          - generic [ref=e995]:
+            - generic [ref=e996]:
+              - generic [ref=e997]: 用量很足
+              - generic [ref=e998]: 漂亮大气上档次
+              - generic [ref=e999]: 高端大气
+              - generic [ref=e1000]: 宝贝漂亮
+              - generic [ref=e1001]: 生活方便
+            - generic [ref=e1002]: 买过的都赞不绝口
+          - generic [ref=e1006]:
+            - generic [ref=e1007]: ¥
+            - generic [ref=e1008]: "239."
+            - generic [ref=e1009]: "00"
+        - link "骆驼（CAMEL）户外露营帐篷天幕二合一便携式防晒加厚黑胶野营帐173BA6B110 简单方便 超大空间 拆装简便 没有异味 极其好用 毫无杂音 柔软舒适 品质保障安心购 ¥ 623. 00" [ref=e1013] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1016]
+          - generic [ref=e1024]: 骆驼（CAMEL）户外露营帐篷天幕二合一便携式防晒加厚黑胶野营帐173BA6B110
+          - generic [ref=e1026]:
+            - generic [ref=e1027]:
+              - generic [ref=e1028]: 简单方便
+              - generic [ref=e1029]: 超大空间
+              - generic [ref=e1030]: 拆装简便
+              - generic [ref=e1031]: 没有异味
+              - generic [ref=e1032]: 极其好用
+              - generic [ref=e1033]: 毫无杂音
+              - generic [ref=e1034]: 柔软舒适
+            - generic [ref=e1035]: 品质保障安心购
+          - generic [ref=e1039]:
+            - generic [ref=e1040]: ¥
+            - generic [ref=e1041]: "623."
+            - generic [ref=e1042]: "00"
+        - link "箭牌（ARROW）马桶家用双漩暴风大冲力虹吸防臭防堵节水马桶缓降连体坐便器 【T52】无棱|抗菌座圈12632 305/300mm 30日售出超500件 商品好评率96% 买过的都赞不绝口 ¥ 1118. 90" [ref=e1046] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1049]
+          - generic [ref=e1055]: 箭牌（ARROW）马桶家用双漩暴风大冲力虹吸防臭防堵节水马桶缓降连体坐便器 【T52】无棱|抗菌座圈12632 305/300mm
+          - generic [ref=e1057]:
+            - generic [ref=e1058]: 30日售出超500件
+            - generic [ref=e1059]: 商品好评率96%
+            - generic [ref=e1060]: 买过的都赞不绝口
+          - generic [ref=e1064]:
+            - generic [ref=e1065]: ¥
+            - generic [ref=e1066]: "1118."
+            - generic [ref=e1067]: "90"
+        - link "机械革命蛟龙16Pro电竞游戏本RTX5060/5070潮玩16英寸笔记本电脑锐龙R7HX/R9HX学生新款旗舰AI设计 R9-8945HX 16G 1TB RTX5060灰 定制 16英寸 2.5K高刷电竞屏 运行流畅 画质清晰 运行快速 简约时尚 做工一流 买过的都赞不绝口 ¥ 9399. 00" [ref=e1071] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1074]
+          - generic [ref=e1080]: 机械革命蛟龙16Pro电竞游戏本RTX5060/5070潮玩16英寸笔记本电脑锐龙R7HX/R9HX学生新款旗舰AI设计 R9-8945HX 16G 1TB RTX5060灰 定制 16英寸 2.5K高刷电竞屏
+          - generic [ref=e1082]:
+            - generic [ref=e1083]:
+              - generic [ref=e1084]: 运行流畅
+              - generic [ref=e1085]: 画质清晰
+              - generic [ref=e1086]: 运行快速
+              - generic [ref=e1087]: 简约时尚
+              - generic [ref=e1088]: 做工一流
+            - generic [ref=e1089]: 买过的都赞不绝口
+          - generic [ref=e1093]:
+            - generic [ref=e1094]: ¥
+            - generic [ref=e1095]: "9399."
+            - generic [ref=e1096]: "00"
+        - link "金橡树泰享Tree天然乳胶床垫泰国原产家用舒脊双人1.8*2米 软硬适中 分期免息 6期 毫无异味 软硬适中 感觉舒适 气味清香 厚薄适中 尺寸合适 做工精细 支撑力强 透气性佳 稳定性佳 整洁有序 高端大气 实惠品质好物 ¥ 2307. 00" [ref=e1100] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1103]
+          - generic [ref=e1111]: 金橡树泰享Tree天然乳胶床垫泰国原产家用舒脊双人1.8*2米 软硬适中
+          - generic [ref=e1113]:
+            - generic [ref=e1114]:
+              - generic [ref=e1115]: 分期免息
+              - generic [ref=e1116]: 6期
+            - generic [ref=e1117]:
+              - generic [ref=e1118]: 毫无异味
+              - generic [ref=e1119]: 软硬适中
+              - generic [ref=e1120]: 感觉舒适
+              - generic [ref=e1121]: 气味清香
+              - generic [ref=e1122]: 厚薄适中
+              - generic [ref=e1123]: 尺寸合适
+              - generic [ref=e1124]: 做工精细
+              - generic [ref=e1125]: 支撑力强
+              - generic [ref=e1126]: 透气性佳
+              - generic [ref=e1127]: 稳定性佳
+              - generic [ref=e1128]: 整洁有序
+              - generic [ref=e1129]: 高端大气
+            - generic [ref=e1130]: 实惠品质好物
+          - generic [ref=e1134]:
+            - generic [ref=e1135]: ¥
+            - generic [ref=e1136]: "2307."
+            - generic [ref=e1137]: "00"
+        - link "光威（GW）3.9米4号上州屋大矶PLUS矶钓竿套装大导环滑漂矶竿超轻超硬钓鱼杆 新品 京东物流 品质保障安心购 ¥ 439. 00" [ref=e1141] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1144]
+          - generic [ref=e1152]: 光威（GW）3.9米4号上州屋大矶PLUS矶钓竿套装大导环滑漂矶竿超轻超硬钓鱼杆
+          - generic [ref=e1154]:
+            - generic [ref=e1155]: 新品
+            - generic [ref=e1156]: 京东物流
+            - generic [ref=e1157]: 品质保障安心购
+          - generic [ref=e1161]:
+            - generic [ref=e1162]: ¥
+            - generic [ref=e1163]: "439."
+            - generic [ref=e1164]: "00"
+        - link "日本品牌进口小拉车折叠便携式买菜中老年人大容量家用便携拉杆购 以下拉杆款享受【品牌1年】 分期免息 6期 商品好评率100% 买过的都赞不绝口 ¥ 76. 00" [ref=e1168] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1171]
+          - generic [ref=e1177]: 日本品牌进口小拉车折叠便携式买菜中老年人大容量家用便携拉杆购 以下拉杆款享受【品牌1年】
+          - generic [ref=e1179]:
+            - generic [ref=e1180]:
+              - generic [ref=e1181]: 分期免息
+              - generic [ref=e1182]: 6期
+            - generic [ref=e1183]: 商品好评率100%
+            - generic [ref=e1184]: 买过的都赞不绝口
+          - generic [ref=e1188]:
+            - generic [ref=e1189]: ¥
+            - generic [ref=e1190]: "76."
+            - generic [ref=e1191]: "00"
+        - link "宜兴紫砂花盆八方盆四件套手工大号树桩罗汉松户外盆景盆 八方盆53*50*31cm 紫砂 特大 买过的都赞不绝口 ¥ 239. 98" [ref=e1195] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - img [ref=e1198]
+          - generic [ref=e1204]: 宜兴紫砂花盆八方盆四件套手工大号树桩罗汉松户外盆景盆 八方盆53*50*31cm 紫砂 特大
+          - generic [ref=e1207]: 买过的都赞不绝口
+          - generic [ref=e1211]:
+            - generic [ref=e1212]: ¥
+            - generic [ref=e1213]: "239."
+            - generic [ref=e1214]: "98"
+  - generic [ref=e1216]:
+    - list [ref=e1218]:
+      - listitem [ref=e1219]:
+        - generic [ref=e1220]: 多
+        - text: 品类齐全，轻松购物
+      - listitem [ref=e1221]:
+        - generic [ref=e1222]: 快
+        - text: 多仓直发，极速配送
+      - listitem [ref=e1223]:
+        - generic [ref=e1224]: 好
+        - text: 正品行货，精致服务
+      - listitem [ref=e1225]:
+        - generic [ref=e1226]: 省
+        - text: 天天低价，畅选无忧
+    - generic [ref=e1229]:
+      - generic [ref=e1230]:
+        - term [ref=e1231]: 购物指南
+        - definition [ref=e1232]:
+          - link "购物流程" [ref=e1233] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-29.html
+        - definition [ref=e1234]:
+          - link "会员介绍" [ref=e1235] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-151.html
+        - definition [ref=e1236]:
+          - link "生活旅行/团购" [ref=e1237] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-297.html
+        - definition [ref=e1238]:
+          - link "常见问题" [ref=e1239] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue.html
+        - definition [ref=e1240]:
+          - link "大家电" [ref=e1241] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-136.html
+        - definition [ref=e1242]:
+          - link "联系客服" [ref=e1243] [cursor=pointer]:
+            - /url: //help.jd.com/user/custom.html
+      - generic [ref=e1244]:
+        - term [ref=e1245]: 配送方式
+        - definition [ref=e1246]:
+          - link "上门自提" [ref=e1247] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-81-100.html
+        - definition [ref=e1248]:
+          - link "211限时达" [ref=e1249] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-81.html
+        - definition [ref=e1250]:
+          - link "配送服务查询" [ref=e1251] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-82.html
+        - definition [ref=e1252]:
+          - link "配送费收取标准" [ref=e1253] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/109-188.html
+      - generic [ref=e1254]:
+        - term [ref=e1255]: 支付方式
+        - definition [ref=e1256]:
+          - link "货到付款" [ref=e1257] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-172.html
+        - definition [ref=e1258]:
+          - link "在线支付" [ref=e1259] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-173.html
+        - definition [ref=e1260]:
+          - link "分期付款" [ref=e1261] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-176.html
+        - definition [ref=e1262]:
+          - link "公司转账" [ref=e1263] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-175.html
+      - generic [ref=e1264]:
+        - term [ref=e1265]: 售后服务
+        - definition [ref=e1266]:
+          - link "售后政策" [ref=e1267] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-112.html
+        - definition [ref=e1268]:
+          - link "价格保护" [ref=e1269] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-132.html
+        - definition [ref=e1270]:
+          - link "退款说明" [ref=e1271] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/130-978.html
+        - definition [ref=e1272]:
+          - link "返修/退换货" [ref=e1273] [cursor=pointer]:
+            - /url: //myjd.jd.com/repair/repairs.action
+        - definition [ref=e1274]:
+          - link "取消订单" [ref=e1275] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-50.html
+      - generic [ref=e1276]:
+        - term [ref=e1277]: 特色服务
+        - definition [ref=e1278]:
+          - link "夺宝岛" [ref=e1279] [cursor=pointer]:
+            - /url: //paipai.jd.com/auction-list/
+        - definition [ref=e1280]:
+          - link "DIY装机" [ref=e1281] [cursor=pointer]:
+            - /url: //help.jd.com/user/issue/list-134.html
+        - definition [ref=e1282]:
+          - link "延保服务" [ref=e1283] [cursor=pointer]:
+            - /url: //fuwu.jd.com/
+        - definition [ref=e1284]:
+          - link "京东E卡" [ref=e1285] [cursor=pointer]:
+            - /url: //o.jd.com/market/index.action
+        - definition [ref=e1286]:
+          - link "京东通信" [ref=e1287] [cursor=pointer]:
+            - /url: //mobile.jd.com/
+        - definition [ref=e1288]:
+          - link "京鱼座智能" [ref=e1289] [cursor=pointer]:
+            - /url: //smart.jd.com/
+  - generic [ref=e1291]:
+    - paragraph [ref=e1293]:
+      - link "关于我们" [ref=e1294] [cursor=pointer]:
+        - /url: //about.jd.com
+      - text: "|"
+      - link "联系我们" [ref=e1295] [cursor=pointer]:
+        - /url: //about.jd.com/contact/
+      - text: "|"
+      - link "联系客服" [ref=e1296] [cursor=pointer]:
+        - /url: //help.jd.com/user/custom.html
+      - text: "|"
+      - link "合作招商" [ref=e1297] [cursor=pointer]:
+        - /url: //lai.jd.com
+      - text: "|"
+      - link "商家帮助" [ref=e1298] [cursor=pointer]:
+        - /url: //helpcenter.jd.com/venderportal/index.html
+      - text: "|"
+      - link "营销中心" [ref=e1299] [cursor=pointer]:
+        - /url: //jzt.jd.com
+      - text: "|"
+      - link "手机京东" [ref=e1300] [cursor=pointer]:
+        - /url: //app.jd.com/
+      - text: "|"
+      - link "友情链接" [ref=e1301] [cursor=pointer]:
+        - /url: //club.jd.com/links.aspx
+      - text: "|"
+      - link "销售联盟" [ref=e1302] [cursor=pointer]:
+        - /url: //union.jd.com/index
+      - text: "|"
+      - link "京东社区" [ref=e1303] [cursor=pointer]:
+        - /url: //pro.jd.com/mall/active/3WA2zN8wkwc9fL9TxAJXHh5Nj79u/index.html
+      - text: "|"
+      - link "风险监测" [ref=e1304] [cursor=pointer]:
+        - /url: //pro.jd.com/mall/active/3TF25tMdrnURET8Ez1cW9hzfg3Jt/index.html
+      - text: "|"
+      - link "质量公告" [ref=e1305] [cursor=pointer]:
+        - /url: //pro.jd.com/mall/active/2udA8Qxf3A54dVVseY5CdUMSgQPs/index.html
+      - text: "|"
+      - link "隐私政策" [ref=e1306] [cursor=pointer]:
+        - /url: //about.jd.com/privacy/
+      - text: "|"
+      - link "京东公益" [ref=e1307] [cursor=pointer]:
+        - /url: //gongyi.jd.com
+      - text: "|"
+      - link "Media & IR" [ref=e1308] [cursor=pointer]:
+        - /url: //corporate.jd.com/
+    - generic [ref=e1309]:
+      - paragraph [ref=e1310]:
+        - link "京公网安备 11000002000088号" [ref=e1311] [cursor=pointer]:
+          - /url: https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=11000002000088
+        - text: "|"
+        - link "京ICP备11041704号" [ref=e1313] [cursor=pointer]:
+          - /url: http://beian.miit.gov.cn
+        - text: "|"
+        - link "ICP" [ref=e1314] [cursor=pointer]:
+          - /url: //h5.m.jd.com/pc/dev/3T3No18XR8k8rpLGLGhgbJ1StAFq/index.html
+        - text: "|"
+        - link "药品医疗器械网络信息服务备案" [ref=e1315] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/2zRnBcZVhdAcWBMvBnoRcUdi3HBt/index.html
+        - text: "|"
+        - link "自营医疗器械经营资质" [ref=e1316] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/MZXpsnbHS3omkFAk4R4jYwXTb4c/index.html
+        - text: "|"
+        - link "药品网络交易第三方平台备案凭证" [ref=e1317] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/2pwvdCM94gBdWruSu82PkqzKyi3U/index.html
+        - text: "|新出发京零 字第大120007号"
+      - paragraph [ref=e1318]:
+        - text: 互联网出版许可证编号新出网证(京)字150号|
+        - link "出版物经营许可证" [ref=e1319] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/3bVDLXHdwVmdQksGF8TtS7ocq1NY/index.html
+        - text: "|违法和不良信息举报电话：4006561155"
+      - paragraph [ref=e1320]:
+        - generic [ref=e1321]:
+          - text: Copyright © 2004 -
+          - emphasis [ref=e1322]: "2026"
+          - text: 京东JINGDONG 版权所有
+        - text: "|消费者维权热线：4006067733"
+        - link "经营证照" [ref=e1323] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/38PitHBfR7ZopNHRSHnuuWR5AMDL/index.html
+        - text: "|"
+        - link "医疗器械第三方平台备案凭证（京）网械平台备字（2023）第00013号" [ref=e1324] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/36mqawDTyFwQpodmiJGf6bvPA8hs/index.html
+        - text: "|"
+        - link "营业执照" [ref=e1325] [cursor=pointer]:
+          - /url: //pro.jd.com/mall/active/5oanqbW74QJ5NLaKPx5QaWpFonw/index.html
+        - text: "|"
+        - link "增值电信业务经营许可证" [ref=e1326] [cursor=pointer]:
+          - /url: https://pro.jd.com/mall/active/3pNwSArkXgfvVYvejSxj44cRgPvQ/index.html
+      - paragraph [ref=e1327]:
+        - text: 京东旗下网站：
+        - link "京东钱包" [ref=e1328] [cursor=pointer]:
+          - /url: https://www.jdpay.com/
+        - text: "|"
+        - link "京东云" [ref=e1329] [cursor=pointer]:
+          - /url: https://www.jdcloud.com
+    - paragraph [ref=e1330]:
+      - link "可信网站信用评估" [ref=e1331] [cursor=pointer]:
+        - /url: https://ss.knet.cn/verifyseal.dll?sn=2008070300100000031&ct=df&pa=294005
+      - link "网络警察提醒你" [ref=e1332] [cursor=pointer]:
+        - /url: https://cyberpolice.mps.gov.cn/
+      - link "诚信网站" [ref=e1333] [cursor=pointer]:
+        - /url: https://search.szfw.org/cert/l/CX20120111001803001836
+      - link "网上有害信息举报专区" [ref=e1334] [cursor=pointer]:
+        - /url: https://www.12377.cn
+      - link "网络举报APP下载" [ref=e1335] [cursor=pointer]:
+        - /url: https://www.12377.cn/node_548446.htm
+      - link "国家知识产权公共服务网" [ref=e1336] [cursor=pointer]:
+        - /url: https://ggfw.cnipa.gov.cn/home
+  - img [ref=e1338]

@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: mcp-server-jar
+  main:
+    web-application-type: none  #关闭Spring Boot Web容器，STDIO模式不需要Tomcat
+    banner-mode: off #关闭Banner信息，避免输出干扰stdout数据流
+  ai:
+    mcp:
+      server:
+        name: mcp-stdio-server     # MCP Server名称，供Client识别
+        version: 1.0.0             # 版本号，用于协议协商
+        stdio: true                # 启用STDIO传输模式
+        type: sync                 # 同步调用模式
+logging:
+  pattern:
+    console: "" # 清空日志 避免日志被输出到客户端 造成干扰

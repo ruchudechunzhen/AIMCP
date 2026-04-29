@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "mcp-stdio-server": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "D:\\AIMCP\\mcp-server-jar\\target\\mcp-server-jar.jar"
+      ]
+    },
+    "playwright": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: mcp-server-sse
+  ai:
+    mcp:
+      server:
+        name: mcp-server-sse
+        version: 1.0.0
+        type: async
+server:
+  port: 8081
